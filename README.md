@@ -1,4 +1,8 @@
-## Hi there 👋
+<picture decoding="async" loading="lazy">
+  <source media="(prefers-color-scheme: light)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=sximelon&theme=summer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=sximelon&screen_effect=true&theme=blue_chill">
+  <img alt="github stats" src="https://pixel-profile.vercel.app/api/github-stats?username=<你的用户名>&theme=summer">
+</picture>
 
 <!--
 **sximelon/sximelon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
