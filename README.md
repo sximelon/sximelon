@@ -1,5 +1,5 @@
 <picture decoding="async" loading="lazy">
-  <source media="(prefers-color-scheme: light)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=sximelon&theme=summer&hide=rank">
+  <source media="(prefers-color-scheme: light)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=sximelon&theme=summer&hide=rank&dithering=true">
   <source media="(prefers-color-scheme: dark)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=sximelon&screen_effect=true&theme=blue_chill&hide=rank">
   <img alt="github stats" src="https://pixel-profile.vercel.app/api/github-stats?username=sximelon&theme=summer&hide=rank">
 </picture>
